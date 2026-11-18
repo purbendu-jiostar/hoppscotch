@@ -1,0 +1,25 @@
+packages/hoppscotch-common/src/helpers/curl/curlparser.ts
+  s_cb13dfaaa5c95c::t_d27e5d3f5e0935 74,77
+  s_cb13dfaaa5c95c::t_66ed852281873f 49,52-63
+  s_cb13dfaaa5c95c::t_8d1565ebb57c80 66,70-73,75-76,78
+  s_cb13dfaaa5c95c::t_48033023a16fca 64,79
+packages/hoppscotch-common/src/helpers/curl/__tests__/curlparser.spec.js
+  s_cb13dfaaa5c95c::t_d27e5d3f5e0935 1068-1077
+  s_cb13dfaaa5c95c::t_bfbb81f5b4d595 1063-1067,1078-1079
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "45145f0c4777344d0c32a88ad353740bf7df0a20",
+  "prompts": {},
+  "sessions": {
+    "s_cb13dfaaa5c95c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edcd-89f1-7af2-b037-e011ed518b82",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "Purbendu Halder <purbendu.halder@jiostar.com>"
+    }
+  }
+}
